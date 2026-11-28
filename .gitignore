@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.DS_Store
+Thumbs.db
+
+.env
+.env.*
+!.env.example
+
+src/services/firebaseConfig.js

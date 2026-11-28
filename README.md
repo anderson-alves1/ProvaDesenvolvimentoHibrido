@@ -20,9 +20,20 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 
 ## Questao 1 - Defeitos que impediam o app de funcionar
 
+## Questao 1 - Defeitos que impediam o app de funcionar
+
 | Arquivo | O que estava errado | Como corrigi |
 |---|---|---|
-| | | |
+| App.js | Importava ProdutoScreen, arquivo inexistente. Também não utilizava o FavoritosProvider. | Corrigi a importação para DetalheScreen e envolvi a navegação com FavoritosProvider. |
+| src/screens/ListaScreen.js | Enviava o parâmetro id ao abrir os detalhes, mas a tela esperava produtoId. | Corrigi a navegação para enviar produtoId. |
+| src/screens/DetalheScreen.js | O setInterval não era encerrado ao sair da tela, podendo causar atualizações desnecessárias. | Armazenei o intervalo e utilizei clearInterval na função de limpeza do useEffect. |
+
+**Testes realizados:**
+- Catálogo carregando os produtos corretamente.
+- Abertura da tela de detalhes.
+- Favoritos funcionando.
+- Favoritos permanecendo salvos após fechar e reabrir o aplicativo.
+- Navegação entre diferentes produtos sem erros.
 
 ## Questao 2 - Avaliacoes no Firebase
 
