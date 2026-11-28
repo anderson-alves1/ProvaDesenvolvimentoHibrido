@@ -6,8 +6,8 @@ A equipe saiu e o app nao roda mais.
 
 ## Aluno
 
-- Nome:
-- Matricula:
+- Nome: Anderson Alves Pereira
+- Matricula: 12501131
 
 ## Como rodar
 
