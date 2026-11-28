@@ -47,7 +47,15 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 - Integracao: o aplicativo consulta as avaliacoes pelo produtoId e exibe nota e comentario na tela de detalhes.
 
 **Teste realizado:** as tres avaliacoes apareceram corretamente na tela de detalhes do produto 1.
+## Questao 3 - Seguranca do Firebase
 
+- A configuracao do Firebase foi separada no arquivo `src/services/firebaseConfig.js`.
+- O arquivo foi adicionado ao `.gitignore` para impedir seu envio ao GitHub.
+- O arquivo `src/services/firebase.js` importa a configuracao separadamente e inicializa o Cloud Firestore.
+- Foi utilizado `git check-ignore` para confirmar que o arquivo esta sendo ignorado.
+- Foi utilizado `git ls-files` para confirmar que o arquivo nao esta sendo rastreado pelo Git.
+
+**Resultado:** as configuracoes locais do Firebase nao foram publicadas no repositorio.
 ## Questao 4 - Problemas escondidos
 
 | Arquivo | Problema | Risco | Como corrigi |
