@@ -66,3 +66,18 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 - Após retornar à lista e aguardar, não foram observadas novas atualizações periódicas causadas pelo temporizador da tela.
 
 **Resultado:** os dois problemas foram corrigidos e testados no navegador.
+## Questão 5 - Tratamento de carregamento e erro
+
+- Arquivo alterado: `src/screens/ListaScreen.js`.
+- Foi criado um estado de carregamento para informar ao usuário quando os produtos estão sendo buscados na API.
+- Durante o carregamento, o aplicativo exibe a mensagem **Carregando...**.
+- Foi implementado tratamento de erros com `try/catch`, exibindo uma mensagem quando não é possível carregar os produtos.
+- O bloco `finally` garante que o estado de carregamento seja encerrado após a tentativa de busca.
+
+**Testes realizados:**
+- Com a conexão disponível, os produtos foram carregados normalmente.
+- Bloqueei temporariamente as requisições para `dummyjson.com` pelo DevTools e atualizei o aplicativo.
+- A mensagem "Não foi possível carregar os produtos. Verifique sua conexão com a internet." apareceu corretamente.
+- Desativei o bloqueio e atualizei novamente. Os produtos voltaram a aparecer.
+
+**Resultado:** o carregamento e o tratamento de falhas de conexão foram implementados e testados.
