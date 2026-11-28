@@ -37,7 +37,16 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 
 ## Questao 2 - Avaliacoes no Firebase
 
-- ID do meu projeto Firebase:
+## Questao 2 - Avaliacoes no Firebase
+
+- Projeto Firebase: prova-a2-dev-hibrido
+- Banco utilizado: Cloud Firestore
+- Colecao criada: avaliacoes
+- Produto avaliado: ID 1
+- Quantidade de avaliacoes cadastradas: 3
+- Integracao: o aplicativo consulta as avaliacoes pelo produtoId e exibe nota e comentario na tela de detalhes.
+
+**Teste realizado:** as tres avaliacoes apareceram corretamente na tela de detalhes do produto 1.
 
 ## Questao 4 - Problemas escondidos
 
